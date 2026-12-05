@@ -3,5 +3,5 @@ Please always provide the [GitHub issue(s)](../issues) your PR is for, as well a
 Fix #<gh-issue-id>
 
 Test URLs:
-- Before: https://main--edsappdemo--prasad23info.aem.live/
-- After: https://<branch>--edsappdemo--prasad23info.aem.live/
+- Before: https://main--edsappdemo--prasad23info.aem.page/{path}
+- After: https://{branch}--edsappdemo--prasad23info.aem.page/{path}

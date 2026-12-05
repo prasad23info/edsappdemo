@@ -19,4 +19,5 @@ Edge Delivery Services. Read a block first. Omissions are in the repo or known.
 - Merging `main` ships code; content publishes separately.
 - A PR without a `{branch}--edsappdemo--prasad23info.aem.page/{path}` link is rejected.
 - All committed files are served. Use `.hlxignore`.
-- Skills: `/plugin marketplace add adobe/skills`, then `aem-edge-delivery-services` (23 skills). For docs, search `site:www.aem.live <terms>`.
+- Skills: `aem-edge-delivery-services@adobe-skills`, enabled in `.claude/settings.json`; setup in `README.md`. Other agents: `npx skills add adobe/skills`. For docs, read the index at https://www.aem.live/llms.txt, or search `site:www.aem.live <terms>`.
+- `/llms.txt` is public and maintained by hand. Update it when key pages change.

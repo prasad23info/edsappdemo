@@ -1,5 +1,5 @@
-# Your Project's Title...
-Your project's description...
+# edsappdemo
+Demo website built with Edge Delivery Services for Adobe Experience Manager Sites.
 
 ## Environments
 - Preview: https://main--edsappdemo--prasad23info.aem.page/
@@ -24,6 +24,24 @@ npm i
 ```sh
 npm run lint
 ```
+
+## AI agent skills
+
+[`.claude/settings.json`](.claude/settings.json) registers the [adobe/skills](https://github.com/adobe/skills) marketplace and enables the `aem-edge-delivery-services` plugin for Claude Code.
+
+Install it once per clone, after trusting the folder:
+
+- VS Code: type `/plugins`, then install `aem-edge-delivery-services` with **Install for this project**.
+- Terminal: `claude plugin install aem-edge-delivery-services@adobe-skills --scope project`
+
+Auto-update is on, so Claude Code picks up new plugin versions after a session starts. Run `/reload-plugins` when prompted. To update by hand:
+
+```sh
+claude plugin marketplace update adobe-skills
+claude plugin update aem-edge-delivery-services@adobe-skills
+```
+
+Other agents can copy the skills with `npx skills add adobe/skills`.
 
 ## Local development
 

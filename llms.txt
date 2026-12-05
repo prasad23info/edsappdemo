@@ -1,0 +1,19 @@
+# edsappdemo
+
+> Demo website built with Edge Delivery Services for Adobe Experience Manager Sites, based on the AEM boilerplate.
+
+Content is authored separately from the code. Each page is also available as Markdown at its `.md` path (the home page is `/index.md`).
+
+## Pages
+
+- [Home](https://main--edsappdemo--prasad23info.aem.live/index.md): Boilerplate starter page
+- [Sitemap](https://main--edsappdemo--prasad23info.aem.live/sitemap.xml): All published pages
+
+## Developer Reference
+
+- [AEM documentation index](https://www.aem.live/llms.txt): Adobe's llms.txt for Edge Delivery Services
+- [Anatomy of a Project](https://www.aem.live/developer/anatomy-of-a-project.md): Repository structure
+- [Markup, Sections, Blocks](https://www.aem.live/developer/markup-sections-blocks.md): How authored content becomes the DOM
+- [Block Collection](https://www.aem.live/developer/block-collection.md): Reference block implementations
+- [Web Performance](https://www.aem.live/developer/keeping-it-100.md): Performance guidelines
+- [AI Coding Agents](https://www.aem.live/developer/ai-coding-agents.md): Working on this stack with AI tools
